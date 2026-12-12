@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+
+</head>
+<body>
+
+<center><h1>UserRegistrationPage</h1>
+
+<form action="registration">
+<input placeholder="Enter the First Name" name="firstname"><br>
+<input placeholder="Enter the Last Name" name="lastname"><br>
+
+<span th:text="${allFieldErrors != null ? allFieldErrors['emailid'] :' ' }"></span>
+<input placeholder="Enter the EmailId" name="emailid"><br>
+
+<span th:text="${allFieldErrors != null ? allFieldErrors['mobilenumber'] :' ' }"></span>
+<input placeholder="Enter the MobileNumber" name="mobilenumber"><br>
+
+<input placeholder="Enter the Password" name="password"> <br>
+<input placeholder="Enter the Address" name="address"><br>
+<input placeholder="Enter the Gender" name="gender"><br>
+<input type="submit">
+
+
+
+</center>
+</form>
+</body>
+</html>
